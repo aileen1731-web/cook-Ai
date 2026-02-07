@@ -1,0 +1,7 @@
+{
+  "name": "AI 레시피 쉐프 (Recipe & Image Chef)",
+  "description": "재료를 입력하면 맞춤 레시피를 추천하고, 맛있는 완성 요리 이미지를 생성합니다. 또한 생성된 이미지를 AI로 편집할 수 있습니다.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
